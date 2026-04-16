@@ -1,0 +1,99 @@
+body {
+font-family: Arial;
+margin: 0;
+background: #ecdcdc;
+}
+
+/* HEADER */
+header {
+background: #dd28c5;
+color: rgb(31, 29, 29);
+padding: 20px;
+}
+
+/* MENU */
+.menu {
+list-style: none;
+display: flex;
+gap: 20px;
+padding: 0;
+}
+
+.menu a {
+color: rgb(14, 13, 13);
+text-decoration: none;
+padding: 6px 10px;
+border-radius: 6px;
+}
+
+.menu a.active-link {
+background: rgb(153, 7, 116);
+color: #131212;
+}
+
+/* MAIN */
+main {
+max-width: 900px;
+margin: auto;
+padding: 20px;
+}
+
+/* SECCIONES */
+.tab {
+display: none;
+background: white;
+padding: 20px;
+margin-bottom: 20px;
+border-radius: 8px;
+}
+
+.tab.active {
+display: block;
+}
+
+/* HERO */
+.hero {
+display: flex;
+gap: 20px;
+align-items: center;
+}
+
+.foto-perfil {
+width: 150px;
+height: 150px;
+border-radius: 50%;
+}
+
+/* PROYECTOS */
+.cards {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+gap: 15px;
+}
+
+.card {
+background: #dfdcf0;
+padding: 15px;
+border-radius: 6px;
+}
+
+/* CONTACTO */
+.contact-links li {
+margin: 10px 0;
+}
+
+.contact-links a {
+display: flex;
+gap: 10px;
+text-decoration: none;
+color: #222;
+font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+background: #222;
+color: white;
+text-align: center;
+padding: 20px;
+}
